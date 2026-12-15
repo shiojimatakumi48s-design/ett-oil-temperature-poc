@@ -1,0 +1,25 @@
+# 手元用メモは公開しない
+plan.md
+
+# データは scripts/download_data.py で取得できるのでコミットしない
+data/raw/*
+!data/raw/.gitkeep
+
+# 実行結果(報告に使う図は reports/figures/ に置く)
+outputs/*
+!outputs/.gitkeep
+
+# モデルの重み
+*.pt
+*.pth
+*.pkl
+
+# 認証情報・個人設定
+.env
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
